@@ -1,0 +1,257 @@
+[
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 1,
+    "fields": {
+      "role": 1,
+      "element": 1,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 2,
+    "fields": {
+      "role": 1,
+      "element": 2,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 3,
+    "fields": {
+      "role": 1,
+      "element": 3,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 4,
+    "fields": {
+      "role": 1,
+      "element": 4,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 5,
+    "fields": {
+      "role": 1,
+      "element": 5,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 6,
+    "fields": {
+      "role": 2,
+      "element": 1,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 7,
+    "fields": {
+      "role": 2,
+      "element": 2,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": false,
+      "delete_all_permission": true,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 8,
+    "fields": {
+      "role": 2,
+      "element": 3,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": true,
+      "update_all_permission": false,
+      "delete_permission": true,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 9,
+    "fields": {
+      "role": 2,
+      "element": 4,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": true,
+      "update_permission": false,
+      "update_all_permission": true,
+      "delete_permission": true,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 10,
+    "fields": {
+      "role": 3,
+      "element": 1,
+      "read_permission": true,
+      "read_all_permission": false,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 11,
+    "fields": {
+      "role": 3,
+      "element": 2,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 12,
+    "fields": {
+      "role": 3,
+      "element": 3,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 13,
+    "fields": {
+      "role": 3,
+      "element": 4,
+      "read_permission": true,
+      "read_all_permission": false,
+      "create_permission": true,
+      "update_permission": true,
+      "update_all_permission": false,
+      "delete_permission": true,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 14,
+    "fields": {
+      "role": 4,
+      "element": 2,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.accessrolerule",
+    "pk": 15,
+    "fields": {
+      "role": 4,
+      "element": 3,
+      "read_permission": false,
+      "read_all_permission": true,
+      "create_permission": false,
+      "update_permission": false,
+      "update_all_permission": false,
+      "delete_permission": false,
+      "delete_all_permission": false,
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  }
+]

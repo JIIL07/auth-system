@@ -1,0 +1,57 @@
+[
+  {
+    "model": "authorization.businesselement",
+    "pk": 1,
+    "fields": {
+      "name": "users",
+      "resource_type": "User",
+      "description": "Управление пользователями",
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.businesselement",
+    "pk": 2,
+    "fields": {
+      "name": "products",
+      "resource_type": "Product",
+      "description": "Управление товарами",
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.businesselement",
+    "pk": 3,
+    "fields": {
+      "name": "stores",
+      "resource_type": "Store",
+      "description": "Управление магазинами",
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.businesselement",
+    "pk": 4,
+    "fields": {
+      "name": "orders",
+      "resource_type": "Order",
+      "description": "Управление заказами",
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  },
+  {
+    "model": "authorization.businesselement",
+    "pk": 5,
+    "fields": {
+      "name": "access_rules",
+      "resource_type": "AccessRoleRule",
+      "description": "Управление правами доступа",
+      "created_at": "2025-01-21T16:30:00Z",
+      "updated_at": "2025-01-21T16:30:00Z"
+    }
+  }
+]
